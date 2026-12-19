@@ -1,0 +1,14 @@
+{
+  "name": "PersonaCore-SLM",
+  "model": {
+    "vocab_size": 73,
+    "block_size": 512,
+    "n_layer": 6,
+    "n_head": 6,
+    "n_embd": 384,
+    "dropout": 0.1
+  },
+  "confidence_threshold": -0.7,
+  "min_similarity": 0.2,
+  "unknown_answer": "I don't know. I only have information about Ruthra."
+}
